@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Hello white");
+﻿Console.WriteLine("hello white");
